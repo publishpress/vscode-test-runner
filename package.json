@@ -1,0 +1,57 @@
+{
+  "name": "test-runner",
+  "displayName": "Test Runner",
+  "description": "Run tests for the current function or file in a persistent terminal",
+  "version": "1.0.1",
+  "publisher": "publishpress",
+  "icon": "images/icon.svg",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:test-runner.runTest",
+    "onCommand:test-runner.runFileTests"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "test-runner.runTest",
+        "title": "Run Test for Current Function"
+      },
+      {
+        "command": "test-runner.runFileTests",
+        "title": "Run Tests for Current File"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "test-runner.runTest",
+        "key": "ctrl+alt+t",
+        "mac": "cmd+alt+t",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "test-runner.runFileTests",
+        "key": "ctrl+alt+a",
+        "mac": "cmd+alt+a",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint"
+  },
+  "dependencies": {
+    "vscode": "^1.1.37"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0"
+  }
+}

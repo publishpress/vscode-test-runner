@@ -1,0 +1,10 @@
+.vscode/**
+.vscode-test/**
+node_modules/**
+.gitignore
+.yarnrc
+vsc-extension-quickstart.md
+**/*.map
+**/.git/**
+**/node_modules/**
+**/.DS_Store
